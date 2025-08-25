@@ -1,14 +1,11 @@
----
-
-# Diário de Bordo do Desenvolvedor
+# 📝 Diário de Bordo do Desenvolvedor
 
 > Registro resumido e objetivo dos aprendizados que levaram o **Mata Mosquito v2.0** do protótipo ao padrão-ouro.
 > Formato inspirado nas anotações da Udemy: **tempo → título → código → insight**.
 
 **Navegação:**
-
-* 🏠 [[Home](https://chatgpt.com/c/index.html)](index.html)
-* 📖 [[Filosofia de Desenvolvimento](https://chatgpt.com/c/filosofia.html)](filosofia.html)
+* 🏠 [[Home|Home]]
+* 📖 [[Filosofia de Desenvolvimento|Filosofia-de-Desenvolvimento-e-Conceitos-do-Curso]]
 * 📝 Diário (você está aqui)
 
 ---
@@ -20,7 +17,7 @@
 ```js
 // Dimensões do palco
 var largura = window.innerWidth
-var altura  = window.innerHeight
+var altura  = window.innerHeight
 
 // Posições aleatórias, evitando negativos (ternário)
 var posicaoX = Math.random() * largura
@@ -33,7 +30,7 @@ var mosquito = document.createElement('img')
 mosquito.src = 'imagens/mosquito.png'
 mosquito.className = 'mosquito1'
 mosquito.style.left = posicaoX + 'px'
-mosquito.style.top  = posicaoY + 'px'
+mosquito.style.top  = posicaoY + 'px'
 mosquito.style.position = 'absolute'
 
 document.body.appendChild(mosquito)
