@@ -10,5 +10,7 @@ Para um recrutador ou líder técnico, esta Wiki serve como um case de estudo so
 
 ### Navegação
 
+* [[A Jornada do Projeto Mata Mosquito]]
 * [[Filosofia de Desenvolvimento e Conceitos do Curso]]
 * [[Diário de Bordo do Desenvolvedor]]
+* [[Evolução Visual e Demonstrações Práticas]]
