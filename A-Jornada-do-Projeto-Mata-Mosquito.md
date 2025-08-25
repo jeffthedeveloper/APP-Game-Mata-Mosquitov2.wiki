@@ -1,12 +1,10 @@
 # 🗺️ A Jornada do Projeto Mata Mosquito
 
-Bem-vindo à Wiki do projeto Mata Mosquito. Este espaço detalha a jornada de transformação de um exercício de curso em uma aplicação web completa e profissional.
-
-As páginas a seguir documentam a filosofia de desenvolvimento, a evolução técnica do código e um diário de bordo com os principais aprendizados adquiridos, desde a manipulação do DOM com JavaScript puro até a implementação de um pipeline de DevOps com GitHub Actions.
+Esta página detalha a jornada de transformação de um exercício de curso em uma aplicação web completa e profissional, desde a aquisição dos conhecimentos fundamentais até os entregáveis da versão final.
 
 ---
 
-### **Linha do Tempo Estratégica**
+### Linha do Tempo Estratégica
 
 #### **Outubro de 2019: A Fundação**
 * **Marco:** Aquisição do primeiro conjunto de cursos focados nos fundamentos do front-end, como "Curso Web Frontend Fundamentos HTML, CSS, JS" e "Curso Completo de Bootstrap 4 + JQuery".
@@ -14,15 +12,15 @@ As páginas a seguir documentam a filosofia de desenvolvimento, a evolução té
 
 #### **Maio de 2020: A Decisão de Acelerar**
 * **Marco:** Aquisição do curso principal, **"Desenvolvimento Web Completo - 20 cursos + 20 projetos"**.
-* **Visão Estratégica:** Unificar o conhecimento de front-end com o back-end (PHP, MySQL) e tecnologias de interação (Ajax, JQuery), com o objetivo claro de criar aplicações completas e, futuramente, explorar o desenvolvimento mobile com frameworks baseados em JavaScript como Ionic e React Native.
+* **Visão Estratégica:** Unificar o conhecimento de front-end com o back-end e tecnologias de interação, com o objetivo claro de criar aplicações completas e, futuramente, explorar o desenvolvimento mobile com frameworks baseados em JavaScript.
 
 #### **2022 - 2023: Fase de Prototipagem e Descoberta**
 * **Marco:** Desenvolvimento das primeiras versões "oldschool" do projeto "Mata Mosquito", aplicando os conceitos aprendidos no módulo de JavaScript.
-* **Foco Técnico:** Validação da mecânica de posicionamento aleatório e manipulação básica do DOM, servindo como um laboratório prático para os fundamentos.
+* **Foco Técnico:** Validação da mecânica de posicionamento aleatório e manipulação básica do DOM.
 
 #### **Junho de 2024: Consolidação do Conhecimento**
-* **Marco:** Conclusão formal do curso "Desenvolvimento Web Completo", totalizando 119.5 horas de estudo e desenvolvimento de múltiplos projetos.
-* **Resultado:** Validação da base teórica e prática necessária para a fase de profissionalização do portfólia.
+* **Marco:** Conclusão formal do curso "Desenvolvimento Web Completo", totalizando 119.5 horas de estudo.
+* **Resultado:** Validação da base teórica e prática necessária para a fase de profissionalização do portfólio.
 
 #### **Agosto de 2025: A Lapidação "Padrão-Ouro"**
 * **Marco:** Um período intensivo de refatoração e modernização do protótipo do "Mata Mosquito".
