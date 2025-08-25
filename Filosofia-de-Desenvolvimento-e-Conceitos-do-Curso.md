@@ -1,5 +1,7 @@
 # 📖 Filosofia de Desenvolvimento e Conceitos do Curso
 
+Conforme orientado pelos instrutores no material bônus do curso "Desenvolvimento Web Completo", este projeto foi uma aplicação prática dos seguintes princípios fundamentais.
+
 ---
 
 ### 🔧 Otimização de Código
