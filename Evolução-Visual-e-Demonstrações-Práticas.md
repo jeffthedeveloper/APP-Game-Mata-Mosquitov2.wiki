@@ -1,3 +1,8 @@
+---
+
+### **Página 4: `Evolução Visual e Demonstrações Práticas.md`**
+
+
 # 🔬 Evolução Visual e Demonstrações Práticas
 
 Esta seção apresenta demonstrações visuais animadas das principais melhorias de lógica e funcionalidades implementadas no projeto, comparando o comportamento do código original (legado) com a versão final e aprimorada.
