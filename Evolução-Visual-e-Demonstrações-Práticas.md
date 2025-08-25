@@ -38,3 +38,18 @@ A versão final introduziu um sistema de dificuldade que altera dinamicamente a 
 ![Níveis de Dificuldade](https://github.com/jeffthedeveloper/APP-Game-Mata-Mosquitov2/blob/Main/wiki/dificuldade.gif?raw=true)
 
 ---
+
+---
+
+### **4. Implementação de Responsividade para Dispositivos Móveis**
+
+Um dos avanços mais significativos na versão final do "Mata Mosquito" foi a implementação de responsividade, tornando o jogo jogável em dispositivos móveis. A versão original era projetada apenas para desktop, resultando em uma experiência inadequada em telas menores.
+
+A demonstração abaixo ilustra lado a lado a experiência em um dispositivo móvel, comparando a versão original (sem responsividade) com a versão final que utiliza media queries e ajustes de interface para proporcionar uma experiência otimizada em telas menores.
+
+| Versão Desktop-Only (Original) | Versão Mobile-Friendly (Aprimorada) |
+| :---: | :---: |
+| _Layout quebra, fundo não preenche a tela corretamente, cursor padrão permanece visível._ | _Layout adaptado com media queries, plano de fundo estendido para preencher a tela, cursor oculto (interação via toque)._ |
+| ![Simulação Desktop-Only em Mobile](https://github.com/jeffthedeveloper/APP-Game-Mata-Mosquitov2/blob/Main/imagens/gameplay_final.gif?raw=true) | ![Simulação Responsiva em Mobile](https://github.com/jeffthedeveloper/APP-Game-Mata-Mosquitov2/blob/Main/wiki/responsividade.gif?raw=true) |
+
+**Nota:** O placeholder `nao-responsivo-placeholder.gif` acima representa visualmente como a versão original, sem media queries, se comportaria em um dispositivo móvel (layout desalinhado, fundo cortado). O GIF `responsividade.gif` demonstra a versão final adaptada para mobile.
